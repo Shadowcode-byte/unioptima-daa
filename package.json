@@ -1,0 +1,22 @@
+{
+  "name": "unioptima",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build:wasm && vite",
+    "build:wasm": "scripts\\build-wasm.cmd",
+    "test:scheduler": "scripts\\test-scheduler.cmd",
+    "test:wasm": "npm run build:wasm && node tests/scheduler_wasm_smoke.mjs",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.5"
+  }
+}
